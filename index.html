@@ -3,31 +3,51 @@
 <head>
     <meta charset="UTF-8">
     <title>Гравітація</title>
-</head>
-<body>
-
-    <h1>Гравітація</h1>
-
-   <img src="photo/1.jpg" width="300"><br><br>
    
+    <link rel="stylesheet" href="style.css">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body id="page-body">
 
-    <p>
-        Гравітація — це сила, яка притягує усі тіла одне до одного. 
-        Завдяки гравітації ми стоїмо на Землі, а планети рухаються навколо Сонця.
-    </p>
+    <header id="site-header">
+        <h1 id="main-title" class="title">Гравітація</h1>
+    </header>
 
-    <h2>Коротка інформація</h2>
-    <ul>
-        <li><b>Автор сторінки:</b> Artem</li>
-        <li><b>Тема:</b> Гравітація</li>
-        <li><b>Призначення:</b> Навчальний міні-сайт</li>
-    </ul>
+    <main id="content">
+        <figure class="hero">
+            <img src="photo/1.jpg" alt="Фото про гравітацію" class="hero__image" width="300">
+            <figcaption class="hero__caption">Ілюстрація гравітації</figcaption>
+        </figure>
 
-    <h3>Навігація</h3>
-    <ul>
-        <li><a href="pages/contact.html">Контакти</a></li>
-        <li><a href="pages/gallery.html">Галерея</a></li>
-    </ul>
+        <section id="intro" class="section">
+            <p class="lead">
+                Гравітація — це сила, яка притягує усі тіла одне до одного. 
+                Завдяки гравітації ми стоїмо на Землі, а планети рухаються навколо Сонця.
+            </p>
+        </section>
+
+        <section id="info" class="section">
+            <h2 class="subtitle">Коротка інформація</h2>
+            <ul class="meta-list">
+                <li><b>Автор сторінки:</b> <span class="author">Artem</span></li>
+                <li><b>Тема:</b> <span class="topic">Гравітація</span></li>
+                <li><b>Призначення:</b> <span class="purpose">Навчальний міні-сайт</span></li>
+            </ul>
+        </section>
+
+        <nav id="main-nav" class="section">
+            <h3 class="nav-title">Навігація</h3>
+            <ul class="nav-list">
+                <li><a class="nav-link" href="pages/contact.html">Контакти</a></li>
+                <li><a class="nav-link" href="pages/gallery.html">Галерея</a></li>
+            </ul>
+        </nav>
+    </main>
+
+    <footer id="site-footer">
+        <p class="footer-text">© 2025 Artem — навчальний сайт</p>
+    </footer>
 
 </body>
 </html>
